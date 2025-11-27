@@ -1,6 +1,6 @@
 module github.com/kubernetes-csi/external-resizer
 
-go 1.22.3
+go 1.24.0
 
 require (
 	github.com/container-storage-interface/spec v1.9.0
@@ -8,7 +8,7 @@ require (
 	github.com/google/gofuzz v1.2.0 // indirect
 	github.com/imdario/mergo v0.3.12 // indirect
 	github.com/kubernetes-csi/csi-lib-utils v0.18.1
-	golang.org/x/oauth2 v0.20.0 // indirect
+	golang.org/x/oauth2 v0.27.0 // indirect
 	golang.org/x/term v0.20.0 // indirect
 	google.golang.org/grpc v1.63.2
 	k8s.io/api v0.30.0
